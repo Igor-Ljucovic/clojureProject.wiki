@@ -1,16 +1,16 @@
-## User instructions:
+## User instructions
 
 Answer the IT Role Compass app's form's questions and see which IT job positions (if any) fit you the most.
 
 
 
-## Why users might want to use this app:
+## Why users might want to use this app
 
 There are numerous web apps/web sites that have the intention of helping their users decide which career path suits them the most, but the recommended career path is often too general. By that, I've meant to say that instead of a specific job position, the user would be given a field of study, such as medicine, psychology, or the IT industry. So imagine that user deciding to go to university, and having to decide which exact major to study. They know that it's going to be in the IT field, but they are stuck between 3-5 options that make the most sense to them, but they just can't decide. This is where our app, IT Role Compass, comes in, helping these users get the more precise answer that they need.
 
 
 
-## About the data used for this app:
+## About the data used for this app
 
 However, there is a reason that there isn't many apps that specify in recommending specific job positions - not enough high quality data for machine learning models. Most companies have no reason to collect the data that is needed for this type of prediction - how much their current IT workers liked doing certain things, and how good they had been at them before they started working on that position, some of their character traits, how satisfied they are with their job (to see if the observation should be included, because we want to make sure to recommend the most satisfactory job possible to our dear users). Usually, companies only collect data about their employees' salary, age, job position, gender and location, since they don't really have a reason keep the data that our app needs. 
 
