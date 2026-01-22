@@ -21,3 +21,17 @@ Some similar job positions were merged into one (such as "Information Security S
 The image below shows how the starting data was transformed before being used for our machine learning algorithm, as well as the evaluation metrics.
 
 <img width="1386" height="1336" alt="job roles python" src="https://github.com/user-attachments/assets/d741bb61-8959-4028-9779-510e601732cf" />
+
+
+
+## About the design decisions
+
+The code follow Bozhidar Batsov's Clojure style guide. Just like any other style guide, it gives us a rough idea of how code should be formatted, I generally followed it, but in some contexts where slightly different formatting made more sense, I formatted it how I felt made more sense.
+
+The expert system weights were inputted by me and not by an actual expert in the field. The logic of the expert system is still the same though, and the weights should that I've set should be pretty similar to the ones an expert would've preferred.
+
+Even though the machine learning algorithm uses different data then the expert system, I made it so that the app automatically translates data from expert system's to machine learning algorithm's data because it would annoy the user too much if they had to enter very similar data twice.
+
+The expert system and machine learning algorithm cannot really be compared since they predict different IT job positions (because the online dataset isn't perfect)
+
+The UI is nothing special, its a CLI app, but if it was a web app, it would basically be the same thing, but with a pretty interface and more easily accessible. I focused much more on the quality of code and making good architectural decisions then I did on the UI. Here's what the app looks like:
