@@ -34,7 +34,9 @@ Even though the machine learning algorithm uses different data then the expert s
 
 The expert system and machine learning algorithm cannot really be compared since they predict different IT job positions (because the online dataset isn't perfect)
 
-The UI is nothing special, its a CLI app, but if it was a web app, it would basically be the same thing, but with a pretty interface and more easily accessible. I focused much more on the quality of code and making good architectural decisions then I did on the UI. Here's what the app looks like:
+I used Midje framework for testing, there are test for almost every non-trivial function. If you don't fully understand what a function does, you can look at the test and get a better idea by looking at its input and output, or the comment explaining the process (if there is a comment for that function).
+
+The UI is nothing special, its a CLI app, but if it was a web app, it would basically be the same thing, but with a pretty interface and more easily accessible. I focused much more on the quality of code and making good architectural decisions then I did on the UI. 20% of the time spent coding, 80% refactoring the already existing code to perfection. Here's what the app looks like in the CLI:
 
 
 <img width="968" height="1458" alt="drugi deo" src="https://github.com/user-attachments/assets/12277c70-e658-43a5-9ad7-050b009e68e0" />
